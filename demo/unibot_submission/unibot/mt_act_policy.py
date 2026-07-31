@@ -8,7 +8,7 @@
   (state/action 各维统计任务间差异不大,模型输出已在归一化空间学得);
   若指令能唯一匹配到某任务的指令文本,则用该任务统计,更精确。
 
-    UNIBOT_SUBMISSION_TOKEN=<t> UNIBOT_ACT_CKPT=checkpoints/multitask_32.pt
+    UNIBOT_SUBMISSION_TOKEN=<t> UNIBOT_ACT_CKPT=checkpoints/multitask_32_aug.pt
 """
 import os
 

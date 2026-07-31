@@ -1,6 +1,6 @@
 """Serve the submission policy (MTACTPolicy) over websocket for the evaluator.
 
-    UNIBOT_SUBMISSION_TOKEN=<token> UNIBOT_ACT_CKPT=checkpoints/multitask_32.pt \
+    UNIBOT_SUBMISSION_TOKEN=<token> UNIBOT_ACT_CKPT=checkpoints/multitask_32_aug.pt \
         python example/run_submission.py [port]
 
 Single-port entry point (README §6, deployment scheme 1: one process per port,

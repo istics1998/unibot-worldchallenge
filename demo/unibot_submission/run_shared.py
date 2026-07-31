@@ -3,7 +3,7 @@
 单进程加载一份 MTACTPolicy,在 8765..8765+N-1 各起一个 PolicyService,全部指向
 同一个 policy 对象。适用于 N≥3、单卡显存放不下 N 份模型的情况(实测单份 ~3.3GB/8GB)。
 
-    UNIBOT_SUBMISSION_TOKEN=<正式token> UNIBOT_ACT_CKPT=checkpoints/multitask_32.pt \
+    UNIBOT_SUBMISSION_TOKEN=<正式token> UNIBOT_ACT_CKPT=checkpoints/multitask_32_aug.pt \
         python run_mt_shared.py [N]        # N 默认 1
 
 并发/隔离说明(手册要求):

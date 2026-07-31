@@ -15,7 +15,7 @@ cd "$HERE"
 # ---- 参数 ----
 N="${1:-}"
 TOKEN="${2:-${UNIBOT_SUBMISSION_TOKEN:-}}"
-CKPT="${UNIBOT_ACT_CKPT:-checkpoints/multitask_32.pt}"
+CKPT="${UNIBOT_ACT_CKPT:-checkpoints/multitask_32_aug.pt}"   # 默认用增强微调权重(泛化更稳);base 为 checkpoints/multitask_32.pt
 CONDA_ENV="${CONDA_ENV:-isaaclab45}"
 BASE_PORT=8765
 
