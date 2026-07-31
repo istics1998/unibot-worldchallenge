@@ -1,0 +1,42 @@
+# === 大文件 / 数据 (GitHub 100MB 硬限制, 且不该进版本控制) ===
+datasets/
+**/frames/
+**/*.parquet
+**/*.mp4
+**/*.avi
+
+# 模型权重 (821MB each, 超限)
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+
+# 日志
+*.log
+logs/
+program/logs/
+.playwright-cli/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.ipynb_checkpoints/
+
+# 环境 / 密钥 (绝不提交 token)
+.env
+*.token
+*token*
+secrets*
+.pid
+*.pid
+
+# 嵌套 git 备份
+**/.git.upstream.bak/
+**/*.git_disabled/
+
+# 系统
+.DS_Store
+Thumbs.db
+.git_push_token

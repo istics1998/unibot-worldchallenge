@@ -1,0 +1,13 @@
+# Submission-side runtime dependencies (MTACTPolicy inference).
+# The official requirements.txt (numpy / msgpack / websockets) covers only the
+# reference stub and the websocket transport; the real policy additionally needs:
+
+torch                     # model inference (tested with 2.x + CUDA)
+opencv-python             # cv2, image preprocessing / resize
+ftfy                      # CLIP tokenizer dependency
+regex                     # CLIP tokenizer dependency
+
+# CLIP (OpenAI) — language encoder for the FiLM-conditioned multitask model.
+# Not on PyPI under this name; install from source:
+#   pip install git+https://github.com/openai/CLIP.git
+clip @ git+https://github.com/openai/CLIP.git

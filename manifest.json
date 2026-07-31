@@ -1,0 +1,197 @@
+{
+  "total_gb": 811.3,
+  "datasets": [
+    {
+      "id": "unitreerobotics/G1_Dex1_HangCup",
+      "gb": 8.8,
+      "files": 51,
+      "downloads": 693
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_ArrangePlates",
+      "gb": 24.09,
+      "files": 126,
+      "downloads": 951
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_ArrangeTestTubes",
+      "gb": 22.51,
+      "files": 118,
+      "downloads": 806
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_ZipUp",
+      "gb": 17.21,
+      "files": 91,
+      "downloads": 584
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_ColorArrangement",
+      "gb": 21.85,
+      "files": 114,
+      "downloads": 600
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_Unlock",
+      "gb": 18.07,
+      "files": 96,
+      "downloads": 495
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_DisconnectEthernet",
+      "gb": 14.05,
+      "files": 77,
+      "downloads": 441
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_ConveyorSorting",
+      "gb": 32.68,
+      "files": 167,
+      "downloads": 592
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_FruitCollection",
+      "gb": 15.95,
+      "files": 86,
+      "downloads": 422
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_FoldTowel",
+      "gb": 28.81,
+      "files": 150,
+      "downloads": 508
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_OrganizeBookshelf",
+      "gb": 16.69,
+      "files": 89,
+      "downloads": 337
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_FruitSorting",
+      "gb": 13.12,
+      "files": 71,
+      "downloads": 328
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_SpellRobot",
+      "gb": 34.18,
+      "files": 179,
+      "downloads": 691
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_OrganizePencilCase",
+      "gb": 29.93,
+      "files": 156,
+      "downloads": 642
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_OrganizeStationery",
+      "gb": 24.39,
+      "files": 128,
+      "downloads": 485
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_StackBowls",
+      "gb": 9.52,
+      "files": 54,
+      "downloads": 329
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_StoreCups",
+      "gb": 21.45,
+      "files": 113,
+      "downloads": 586
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_OrganizeTools",
+      "gb": 52.36,
+      "files": 271,
+      "downloads": 1023
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_PackDoll",
+      "gb": 32.38,
+      "files": 168,
+      "downloads": 682
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_PackBag",
+      "gb": 18.52,
+      "files": 98,
+      "downloads": 433
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_PackPhone",
+      "gb": 29.2,
+      "files": 153,
+      "downloads": 570
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_StoreEarphones",
+      "gb": 27.01,
+      "files": 141,
+      "downloads": 571
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_StorePaddle",
+      "gb": 40.51,
+      "files": 211,
+      "downloads": 764
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_PaperCupStacking",
+      "gb": 20.86,
+      "files": 110,
+      "downloads": 513
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_PickOutBatteries",
+      "gb": 31.56,
+      "files": 163,
+      "downloads": 648
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_ToolboxStorage",
+      "gb": 68.93,
+      "files": 354,
+      "downloads": 1159
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_PlugCharger",
+      "gb": 12.95,
+      "files": 72,
+      "downloads": 478
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_SyringeWaterTransfer",
+      "gb": 27.24,
+      "files": 141,
+      "downloads": 557
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_PlugInEthernet",
+      "gb": 21.2,
+      "files": 111,
+      "downloads": 640
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_PlacePhotoFrame",
+      "gb": 14.37,
+      "files": 77,
+      "downloads": 407
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_RemovePinnedNote",
+      "gb": 35.91,
+      "files": 184,
+      "downloads": 790
+    },
+    {
+      "id": "unitreerobotics/G1_Dex1_PourOutMedicine",
+      "gb": 25.0,
+      "files": 130,
+      "downloads": 737
+    }
+  ]
+}
