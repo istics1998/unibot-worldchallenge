@@ -1,0 +1,31 @@
+# 训练所需依赖(在 requirements.txt 的运行时依赖之外)。
+# 版本为本工作区实测可复现的组合(Python 3.10, CUDA 13.0)。
+# 安装: pip install -r requirements-train.txt
+
+# --- 深度学习 ---
+torch==2.13.0
+torchvision==0.28.0
+transformers==4.41.2
+
+# --- CLIP 文本编码器 (ViT-B/32, 训练时冻结) ---
+# 即 OpenAI CLIP,PyPI 包名 openai-clip,import 名为 clip。
+# 首次 clip.load("ViT-B/32") 会从 OpenAI CDN 下载 338MB 权重到 ~/.cache/clip/。
+openai-clip==1.0.1
+ftfy==6.3.1
+regex==2026.7.19
+
+# --- 数据读取 / 图像 / 视频解码 ---
+numpy==2.2.6
+pandas==2.3.3
+pyarrow==25.0.0
+opencv-python==4.11.0.86
+av==17.1.0            # 提帧阶段解码 AV1/H.264 视频
+pillow==11.3.0
+
+# --- 数据集下载 ---
+huggingface_hub==0.23.4   # 走 hf-mirror 镜像下载
+
+# --- 运行时(策略服务器,与 requirements.txt 相同,列此便于一次装齐) ---
+msgpack==1.2.1
+websockets==16.1.1
+tqdm==4.68.4

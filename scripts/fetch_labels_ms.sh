@@ -2,7 +2,7 @@
 # 从 ModelScope 下载各任务 data/chunk-000/file-000.parquet(state/action 标签)。
 # 本地各任务只有低序号 episode,全部落在 file-000 内,故仅需下这一片。
 set -uo pipefail
-BASE="/home/ist/桌面/unitree/datasets"
+BASE="$(cd "$(dirname "$0")/.." && pwd)/datasets"
 MS="https://www.modelscope.cn/api/v1/datasets/unitreerobotics"
 ok=0; skip=0; fail=0
 for d in "$BASE"/G1_Dex1_*; do

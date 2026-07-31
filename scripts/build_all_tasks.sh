@@ -4,8 +4,8 @@
 # 用法: MAX_EPS=25 bash scripts/build_all_tasks.sh <task1> <task2> ...
 set -u
 cd "$(dirname "$0")/.."
-source /home/ist/miniconda3/etc/profile.d/conda.sh
-conda activate isaaclab45
+source "${CONDA_HOME:-$HOME/miniconda3}/etc/profile.d/conda.sh"
+conda activate "${ENV_NAME:-unibot}"
 export MAX_EPS="${MAX_EPS:-25}"
 
 for TASK in "$@"; do
