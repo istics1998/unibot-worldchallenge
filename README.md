@@ -93,6 +93,35 @@ python run_shared.py            # 起 N 端口共享服务
 
 自测(官方 client 走完 5 步握手):`program/example/run_client.py`。
 
+### 5. 防失控保护(可选,护真机)
+
+部署侧内置 `SafetyLimiter`([program/unibot/safety.py](program/unibot/safety.py)),
+由环境变量 `UNIBOT_SAFETY` 选档,**默认 off,比赛/仿真行为逐字节不变**:
+
+| 模式 | 行为 |
+|------|------|
+| `off`(默认) | 不处理,原样输出(已验证的提交不受影响) |
+| `clamp` | NaN/Inf 兜底 + 各关节钳到示教物理范围 `[min,max]` |
+| `full` | 在 clamp 基础上再做速率限制(相邻步 + 首步相对实测位置,杜绝突跳) |
+
+物理限位表 `action_limits.json` 由 [scripts/build_action_limits.py](program/scripts/build_action_limits.py)
+扫描全部 32 任务示教数据生成(`min/max/q01/q99` + 数据驱动的 `max_step`),随包发布。
+**真机建议 `UNIBOT_SAFETY=full`**;可选 `UNIBOT_SAFETY_MARGIN`(范围外扩比例)。
+测试:`python test_safety.py`(off/clamp/full 三档断言)。
+
+### 6. 本地评估 / 可视化(不占显存,CPU 可跑)
+
+- [scripts/eval_all_tasks.py](program/scripts/eval_all_tasks.py) — 跨 32 任务的开环
+  单步动作 MAE 汇总,定位强弱任务。当前 aug2:**arm MAE 均值 0.026 rad(~1.5°),
+  中位 0.024,最差 PlacePhotoFrame 0.075 / StoreCups 0.061**;夹爪噪声更大。结果存
+  [program/eval_all_tasks.json](program/eval_all_tasks.json)。
+- [compare_pred_vs_gt.py](program/compare_pred_vs_gt.py) — 单任务单 episode:模型预测
+  关节轨迹 vs 真值叠图(开环,衡量单步预测质量,非闭环成功率)。
+- [replay_episode.py](program/replay_episode.py) — 4 相机示教录像回放成 WebM。
+
+> 注:以上均为**开环单步**指标(每步用真值观测,不回灌),衡量动作预测质量;
+> **闭环任务成功率只有主办方仿真能测**,本地无对应场景资产。
+
 ---
 
 ## 目录结构

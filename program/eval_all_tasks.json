@@ -1,0 +1,386 @@
+{
+  "G1_Dex1_ArrangePlates": {
+    "arm_mae": 0.016842559445649385,
+    "grip_mae": 0.24571015313267708,
+    "n_frames": 49,
+    "per_key": {
+      "action.left_gripper": 0.11883986741304398,
+      "action.right_gripper": 0.3725804388523102,
+      "action.pivot": 0.0002282828208990395,
+      "action.left_arm": 0.015023085288703442,
+      "action.right_arm": 0.01866203360259533
+    }
+  },
+  "G1_Dex1_ArrangeTestTubes": {
+    "arm_mae": 0.0234576053917408,
+    "grip_mae": 0.4251282215118408,
+    "n_frames": 28,
+    "per_key": {
+      "action.left_gripper": 0.44070571660995483,
+      "action.right_gripper": 0.4095507264137268,
+      "action.pivot": 0.0008698726305738091,
+      "action.left_arm": 0.02632366307079792,
+      "action.right_arm": 0.020591547712683678
+    }
+  },
+  "G1_Dex1_ColorArrangement": {
+    "arm_mae": 0.02470691315829754,
+    "grip_mae": 0.5531605333089828,
+    "n_frames": 15,
+    "per_key": {
+      "action.left_gripper": 0.28883835673332214,
+      "action.right_gripper": 0.8174827098846436,
+      "action.pivot": 0.0003130687982775271,
+      "action.left_arm": 0.020273154601454735,
+      "action.right_arm": 0.029140671715140343
+    }
+  },
+  "G1_Dex1_ConveyorSorting": {
+    "arm_mae": 0.027298822067677975,
+    "grip_mae": 0.4751941189169884,
+    "n_frames": 12,
+    "per_key": {
+      "action.left_gripper": 0.1624910682439804,
+      "action.right_gripper": 0.7878971695899963,
+      "action.pivot": 0.0001257414260180667,
+      "action.left_arm": 0.033937931060791016,
+      "action.right_arm": 0.020659713074564934
+    }
+  },
+  "G1_Dex1_DisconnectEthernet": {
+    "arm_mae": 0.01889361720532179,
+    "grip_mae": 0.23860789835453033,
+    "n_frames": 12,
+    "per_key": {
+      "action.left_gripper": 0.26806458830833435,
+      "action.right_gripper": 0.20915120840072632,
+      "action.pivot": 0.00011009367881342769,
+      "action.left_arm": 0.018485698848962784,
+      "action.right_arm": 0.019301535561680794
+    }
+  },
+  "G1_Dex1_FoldTowel": {
+    "arm_mae": 0.02722154464572668,
+    "grip_mae": 0.29325248301029205,
+    "n_frames": 111,
+    "per_key": {
+      "action.left_gripper": 0.2783031761646271,
+      "action.right_gripper": 0.30820178985595703,
+      "action.pivot": 0.018952075392007828,
+      "action.left_arm": 0.028284970670938492,
+      "action.right_arm": 0.02615811862051487
+    }
+  },
+  "G1_Dex1_FruitCollection": {
+    "arm_mae": 0.01818327233195305,
+    "grip_mae": 0.4889293760061264,
+    "n_frames": 12,
+    "per_key": {
+      "action.left_gripper": 0.46482935547828674,
+      "action.right_gripper": 0.5130293965339661,
+      "action.pivot": 0.00030486879404634237,
+      "action.left_arm": 0.017717944458127022,
+      "action.right_arm": 0.018648600205779076
+    }
+  },
+  "G1_Dex1_FruitSorting": {
+    "arm_mae": 0.016926724463701248,
+    "grip_mae": 0.6455930769443512,
+    "n_frames": 19,
+    "per_key": {
+      "action.left_gripper": 0.6034412384033203,
+      "action.right_gripper": 0.6877449154853821,
+      "action.pivot": 0.0005448937299661338,
+      "action.left_arm": 0.01629115641117096,
+      "action.right_arm": 0.017562292516231537
+    }
+  },
+  "G1_Dex1_HangCup": {
+    "arm_mae": 0.019698001444339752,
+    "grip_mae": 0.4667045921087265,
+    "n_frames": 18,
+    "per_key": {
+      "action.left_gripper": 0.675049901008606,
+      "action.right_gripper": 0.25835928320884705,
+      "action.pivot": 0.0001721210137475282,
+      "action.left_arm": 0.02033071778714657,
+      "action.right_arm": 0.019065285101532936
+    }
+  },
+  "G1_Dex1_OrganizeBookshelf": {
+    "arm_mae": 0.027420363388955593,
+    "grip_mae": 0.3253161758184433,
+    "n_frames": 15,
+    "per_key": {
+      "action.left_gripper": 0.2673592269420624,
+      "action.right_gripper": 0.3832731246948242,
+      "action.pivot": 0.00021123960323166102,
+      "action.left_arm": 0.025019900873303413,
+      "action.right_arm": 0.029820825904607773
+    }
+  },
+  "G1_Dex1_OrganizePencilCase": {
+    "arm_mae": 0.02330246288329363,
+    "grip_mae": 0.6088020652532578,
+    "n_frames": 26,
+    "per_key": {
+      "action.left_gripper": 0.8095384836196899,
+      "action.right_gripper": 0.40806564688682556,
+      "action.pivot": 0.0012731216847896576,
+      "action.left_arm": 0.021176708862185478,
+      "action.right_arm": 0.02542821690440178
+    }
+  },
+  "G1_Dex1_OrganizeStationery": {
+    "arm_mae": 0.018805294297635555,
+    "grip_mae": 0.37602896243333817,
+    "n_frames": 42,
+    "per_key": {
+      "action.left_gripper": 0.24498571455478668,
+      "action.right_gripper": 0.5070722103118896,
+      "action.pivot": 0.00042157561983913183,
+      "action.left_arm": 0.01690693572163582,
+      "action.right_arm": 0.020703652873635292
+    }
+  },
+  "G1_Dex1_OrganizeTools": {
+    "arm_mae": 0.025009545497596264,
+    "grip_mae": 0.42245133221149445,
+    "n_frames": 31,
+    "per_key": {
+      "action.left_gripper": 0.34536439180374146,
+      "action.right_gripper": 0.49953827261924744,
+      "action.pivot": 0.02380349114537239,
+      "action.left_arm": 0.028108658269047737,
+      "action.right_arm": 0.02191043272614479
+    }
+  },
+  "G1_Dex1_PackBag": {
+    "arm_mae": 0.02116675116121769,
+    "grip_mae": 0.4993833154439926,
+    "n_frames": 26,
+    "per_key": {
+      "action.left_gripper": 0.2249642312526703,
+      "action.right_gripper": 0.7738023996353149,
+      "action.pivot": 0.0003713769547175616,
+      "action.left_arm": 0.025681408122181892,
+      "action.right_arm": 0.016652094200253487
+    }
+  },
+  "G1_Dex1_PackDoll": {
+    "arm_mae": 0.028848206624388695,
+    "grip_mae": 0.5329989641904831,
+    "n_frames": 29,
+    "per_key": {
+      "action.left_gripper": 0.45803359150886536,
+      "action.right_gripper": 0.6079643368721008,
+      "action.pivot": 0.00019352139497641474,
+      "action.left_arm": 0.028089694678783417,
+      "action.right_arm": 0.029606718569993973
+    }
+  },
+  "G1_Dex1_PackPhone": {
+    "arm_mae": 0.023615611717104912,
+    "grip_mae": 0.47140078246593475,
+    "n_frames": 41,
+    "per_key": {
+      "action.left_gripper": 0.35395511984825134,
+      "action.right_gripper": 0.5888464450836182,
+      "action.pivot": 0.00013755289546679705,
+      "action.left_arm": 0.025317270308732986,
+      "action.right_arm": 0.021913953125476837
+    }
+  },
+  "G1_Dex1_PaperCupStacking": {
+    "arm_mae": 0.021022251807153225,
+    "grip_mae": 0.6481831967830658,
+    "n_frames": 16,
+    "per_key": {
+      "action.left_gripper": 0.6622344255447388,
+      "action.right_gripper": 0.6341319680213928,
+      "action.pivot": 0.0039594098925590515,
+      "action.left_arm": 0.0258718803524971,
+      "action.right_arm": 0.01617262326180935
+    }
+  },
+  "G1_Dex1_PickOutBatteries": {
+    "arm_mae": 0.021833939477801323,
+    "grip_mae": 0.394837386906147,
+    "n_frames": 20,
+    "per_key": {
+      "action.left_gripper": 0.6259377598762512,
+      "action.right_gripper": 0.16373701393604279,
+      "action.pivot": 0.000673747796099633,
+      "action.left_arm": 0.023077484220266342,
+      "action.right_arm": 0.020590394735336304
+    }
+  },
+  "G1_Dex1_PlacePhotoFrame": {
+    "arm_mae": 0.07477991282939911,
+    "grip_mae": 0.2924640327692032,
+    "n_frames": 15,
+    "per_key": {
+      "action.left_gripper": 0.27714815735816956,
+      "action.right_gripper": 0.3077799081802368,
+      "action.pivot": 8.522030111635104e-05,
+      "action.left_arm": 0.058408223092556,
+      "action.right_arm": 0.09115160256624222
+    }
+  },
+  "G1_Dex1_PlugCharger": {
+    "arm_mae": 0.030321737751364708,
+    "grip_mae": 0.20038608089089394,
+    "n_frames": 53,
+    "per_key": {
+      "action.left_gripper": 0.12218157202005386,
+      "action.right_gripper": 0.278590589761734,
+      "action.pivot": 0.0007508591515943408,
+      "action.left_arm": 0.03584517538547516,
+      "action.right_arm": 0.024798300117254257
+    }
+  },
+  "G1_Dex1_PlugInEthernet": {
+    "arm_mae": 0.025610200129449368,
+    "grip_mae": 0.39798931777477264,
+    "n_frames": 26,
+    "per_key": {
+      "action.left_gripper": 0.24356916546821594,
+      "action.right_gripper": 0.5524094700813293,
+      "action.pivot": 0.00036355602787807584,
+      "action.left_arm": 0.025327282026410103,
+      "action.right_arm": 0.025893118232488632
+    }
+  },
+  "G1_Dex1_PourOutMedicine": {
+    "arm_mae": 0.024151246063411236,
+    "grip_mae": 0.33242595940828323,
+    "n_frames": 27,
+    "per_key": {
+      "action.left_gripper": 0.10874797403812408,
+      "action.right_gripper": 0.5561039447784424,
+      "action.pivot": 0.00048162159509956837,
+      "action.left_arm": 0.02284897491335869,
+      "action.right_arm": 0.025453517213463783
+    }
+  },
+  "G1_Dex1_RemovePinnedNote": {
+    "arm_mae": 0.026116722263395786,
+    "grip_mae": 0.6712170243263245,
+    "n_frames": 18,
+    "per_key": {
+      "action.left_gripper": 0.8385494351387024,
+      "action.right_gripper": 0.5038846135139465,
+      "action.pivot": 0.001480999868363142,
+      "action.left_arm": 0.034569282084703445,
+      "action.right_arm": 0.017664162442088127
+    }
+  },
+  "G1_Dex1_SpellRobot": {
+    "arm_mae": 0.014674210920929909,
+    "grip_mae": 0.4459429979324341,
+    "n_frames": 30,
+    "per_key": {
+      "action.left_gripper": 0.7494315505027771,
+      "action.right_gripper": 0.14245444536209106,
+      "action.pivot": 0.0003207724657841027,
+      "action.left_arm": 0.015299049206078053,
+      "action.right_arm": 0.014049372635781765
+    }
+  },
+  "G1_Dex1_StackBowls": {
+    "arm_mae": 0.026759643107652664,
+    "grip_mae": 0.2105015031993389,
+    "n_frames": 14,
+    "per_key": {
+      "action.left_gripper": 0.3600844442844391,
+      "action.right_gripper": 0.06091856211423874,
+      "action.pivot": 0.00039957434637472034,
+      "action.left_arm": 0.02940564788877964,
+      "action.right_arm": 0.024113638326525688
+    }
+  },
+  "G1_Dex1_StoreCups": {
+    "arm_mae": 0.06101720593869686,
+    "grip_mae": 0.2356835976243019,
+    "n_frames": 83,
+    "per_key": {
+      "action.left_gripper": 0.3783000707626343,
+      "action.right_gripper": 0.09306712448596954,
+      "action.pivot": 0.0006950715905986726,
+      "action.left_arm": 0.07660018652677536,
+      "action.right_arm": 0.04543422535061836
+    }
+  },
+  "G1_Dex1_StoreEarphones": {
+    "arm_mae": 0.03178912214934826,
+    "grip_mae": 0.1285182163119316,
+    "n_frames": 30,
+    "per_key": {
+      "action.left_gripper": 0.09628996253013611,
+      "action.right_gripper": 0.1607464700937271,
+      "action.pivot": 0.0004735571565106511,
+      "action.left_arm": 0.03296215087175369,
+      "action.right_arm": 0.030616093426942825
+    }
+  },
+  "G1_Dex1_StorePaddle": {
+    "arm_mae": 0.03131338022649288,
+    "grip_mae": 0.20868390053510666,
+    "n_frames": 50,
+    "per_key": {
+      "action.left_gripper": 0.2493232935667038,
+      "action.right_gripper": 0.16804450750350952,
+      "action.pivot": 0.019152890890836716,
+      "action.left_arm": 0.03526925668120384,
+      "action.right_arm": 0.02735750377178192
+    }
+  },
+  "G1_Dex1_SyringeWaterTransfer": {
+    "arm_mae": 0.026469665579497814,
+    "grip_mae": 0.20287436991930008,
+    "n_frames": 19,
+    "per_key": {
+      "action.left_gripper": 0.1681482344865799,
+      "action.right_gripper": 0.23760050535202026,
+      "action.pivot": 0.0002587767958175391,
+      "action.left_arm": 0.030347462743520737,
+      "action.right_arm": 0.02259186841547489
+    }
+  },
+  "G1_Dex1_ToolboxStorage": {
+    "arm_mae": 0.023085102438926697,
+    "grip_mae": 0.20241772383451462,
+    "n_frames": 40,
+    "per_key": {
+      "action.left_gripper": 0.19999994337558746,
+      "action.right_gripper": 0.20483550429344177,
+      "action.pivot": 0.00018115589045919478,
+      "action.left_arm": 0.02198747918009758,
+      "action.right_arm": 0.024182725697755814
+    }
+  },
+  "G1_Dex1_Unlock": {
+    "arm_mae": 0.020255734212696552,
+    "grip_mae": 0.4225446283817291,
+    "n_frames": 29,
+    "per_key": {
+      "action.left_gripper": 0.4325621426105499,
+      "action.right_gripper": 0.4125271141529083,
+      "action.pivot": 0.0018338181544095278,
+      "action.left_arm": 0.020152609795331955,
+      "action.right_arm": 0.02035885863006115
+    }
+  },
+  "G1_Dex1_ZipUp": {
+    "arm_mae": 0.015969702508300543,
+    "grip_mae": 0.4145250767469406,
+    "n_frames": 15,
+    "per_key": {
+      "action.left_gripper": 0.18136277794837952,
+      "action.right_gripper": 0.6476873755455017,
+      "action.pivot": 0.0002541911671869457,
+      "action.left_arm": 0.016658686101436615,
+      "action.right_arm": 0.01528071891516447
+    }
+  }
+}

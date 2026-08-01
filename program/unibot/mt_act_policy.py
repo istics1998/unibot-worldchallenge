@@ -8,7 +8,10 @@
   (state/action 各维统计任务间差异不大,模型输出已在归一化空间学得);
   若指令能唯一匹配到某任务的指令文本,则用该任务统计,更精确。
 
-    UNIBOT_SUBMISSION_TOKEN=<t> UNIBOT_ACT_CKPT=checkpoints/multitask_32.pt
+    UNIBOT_SUBMISSION_TOKEN=<t> UNIBOT_ACT_CKPT=checkpoints/multitask_32_aug2.pt
+
+可选防失控保护(护真机):设 UNIBOT_SAFETY=clamp|full 启用 SafetyLimiter
+(默认 off,提交/仿真行为不变)。见 unibot/safety.py。
 """
 import os
 
@@ -20,6 +23,7 @@ from .train.multitask_model_v2 import MultiTaskACTv2
 from .train.act_dataset import CAMS, IMAGENET_MEAN, IMAGENET_STD
 from .train.torch_dataset import OBS_STATE_KEYS
 from . import mapping
+from .safety import SafetyLimiter
 
 IFACE_CAM = {
     "observation.images.cam_left_high":   "head_stereo_left",
@@ -52,6 +56,11 @@ class MTACTPolicy:
                                     self.action_chunk, n_cams=self.cfg["n_cams"]).to(self.dev)
         self.model.load_state_dict(ck["model"])
         self.model.eval()
+        # 可选防失控保护层(默认 off:原样返回,提交行为不变)
+        self.safety = SafetyLimiter(action_keys=self.action_keys)
+        if self.safety.enabled:
+            print(f"[MTACTPolicy] SafetyLimiter ON (mode={self.safety.mode}, "
+                  f"margin={self.safety.margin})")
         # 上一条指令 -> 缓存的默认指令(评测器不变的话省重复匹配)
         self._last_instr = None
         self._warmup()
@@ -130,6 +139,8 @@ class MTACTPolicy:
             d = mapping.IFACE_DIMS[k]
             col = pred[:, off:off + d]; off += d
             action[k] = np.stack([self._denorm(k, col[t]) for t in range(self.action_chunk)]).astype(np.float32)
+        # 防失控保护(off 档原样返回;clamp/full 见 safety.py)
+        action = self.safety.apply(action, obs)
         return action
 
     def reset(self):
