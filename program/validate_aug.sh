@@ -5,7 +5,7 @@ cd /home/ist/桌面/unitree/program
 source ~/miniconda3/etc/profile.d/conda.sh
 conda activate isaaclab45
 
-CKPT_ABS="/home/ist/桌面/unitree/program/checkpoints/multitask_32_aug.pt"
+CKPT_ABS="${CKPT_ABS:-/home/ist/桌面/unitree/program/checkpoints/multitask_32_aug.pt}"
 if [ ! -f "$CKPT_ABS" ]; then
   echo "ERROR: $CKPT_ABS not found"; exit 1
 fi
@@ -71,7 +71,7 @@ PY
 echo ""
 echo "=== 3. Size comparison ==="
 cd /home/ist/桌面/unitree/program
-ls -lh checkpoints/multitask_32.pt checkpoints/multitask_32_aug.pt | awk '{print $9, $5}'
+ls -lh checkpoints/multitask_32.pt checkpoints/multitask_32_aug.pt checkpoints/multitask_32_aug2.pt 2>/dev/null | awk '{print $9, $5}'
 
 echo ""
 echo "=== ALL CHECKS PASSED ==="

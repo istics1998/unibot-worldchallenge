@@ -63,11 +63,13 @@ bash reproduce.sh train    # 3) 训练 base + 增强微调
 
 | 阶段 | 权重产出 | LR | epochs | 增强 | 说明 |
 |------|----------|----|--------|------|------|
-| base | `multitask_32.pt` | 1e-4 | 40 | 否 | 从零训练 |
-| 增强微调 | `multitask_32_aug.pt` | 6e-5 | 24 | 是 | `--init-weights` 暖启动 |
+| base | `multitask_32.pt` | 1e-4 | 40 | 否 | 从零训练,best val 0.0480 |
+| 增强微调 r1 | `multitask_32_aug.pt` | 6e-5 | 24 | 是 | 从 base `--init-weights` 暖启动,best val 0.0486 |
+| 增强微调 r2 | `multitask_32_aug2.pt` | 4e-5 | 14 | 是 | 从 r1 `--resume` 续训,best val **0.0468**(提交默认) |
 
 关键超参:`--model v2 --control joint --chunk 16 --obs-chunk 2 --batch 8
 --stride 2 --lang-drop 0.15`。优化器 AdamW(wd=1e-4)+ 余弦退火 + AMP。L1 loss。
+提交默认权重为 `multitask_32_aug2.pt`(三者验证损失最优)。
 
 图像增强(仅训练期,验证用干净图)针对 5 类泛化(光照/位置/背景/干扰物/未见
 物体)设计:亮度对比度抖动、HSV 色相饱和度、仿射平移缩放(BORDER_REFLECT_101)、
@@ -85,7 +87,7 @@ bash reproduce.sh train    # 3) 训练 base + 增强微调
 ```bash
 cd demo/unibot_submission
 export UNIBOT_SUBMISSION_TOKEN=<评测方下发的临时 token>
-export UNIBOT_ACT_CKPT=/path/to/checkpoints/multitask_32_aug.pt
+export UNIBOT_ACT_CKPT=/path/to/checkpoints/multitask_32_aug2.pt
 python run_shared.py            # 起 N 端口共享服务
 ```
 
