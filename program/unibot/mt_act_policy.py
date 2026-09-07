@@ -98,11 +98,20 @@ class MTACTPolicy:
 
     @property
     def metadata(self):
-        data_keys = ["observation.language"] + list(IFACE_CAM.keys()) + list(OBS_STATE_KEYS)
+        # 新协议:obs_delta_indices 替代 data_keys + obs_chunk_size
+        # obs_chunk=2 → 索引 [-1, 0](前1帧+当前帧)
+        offsets = list(range(-self.obs_chunk + 1, 1))  # obs_chunk=2 → [-1, 0]
+        obs_delta_indices = {"observation.language": [0]}
+        for c in IFACE_CAM.keys():
+            obs_delta_indices[c] = offsets
+        for k in OBS_STATE_KEYS:
+            obs_delta_indices[k] = offsets
+        # 新协议:image_resize 告诉测试端缩放目标(降低传输量)
+        image_resize = {c: [TRAIN_H, TRAIN_W] for c in IFACE_CAM.keys()}
         return {
             "control_space":     self._control_space,
-            "data_keys":         data_keys,
-            "obs_chunk_size":    self.obs_chunk,
+            "obs_delta_indices": obs_delta_indices,
+            "image_resize":      image_resize,
             "action_chunk_size": self.action_chunk,
             "token":             self._token,
         }

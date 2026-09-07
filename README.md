@@ -79,6 +79,11 @@ bash reproduce.sh train    # 3) 训练 base + 增强微调
 
 ### 4. 部署(策略服务器)
 
+**协议更新 2026-08-01**:主办方优化通信流程,metadata 改用 `obs_delta_indices`(替代
+`data_keys`+`obs_chunk_size`,支持跳帧叠帧)+ `image_resize`(测试端缩放后传输,降低
+网络延迟)+ 图像走 JPEG-95 编码。已适配:obs_chunk=2 → offsets `[-1,0]`,图像 resize
+到 240×320。旧协议代码存 `demo/unibot_submission.backup_*`。
+
 模型架构/接口在 [demo/unibot_submission/](demo/unibot_submission/) 与
 [program/unibot/mt_act_policy.py](program/unibot/mt_act_policy.py) 中,训练不
 改动它们。方案二「共享模型多端口」:一个 MTACTPolicy 经 `threading.Lock`

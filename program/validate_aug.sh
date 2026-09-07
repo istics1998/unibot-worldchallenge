@@ -36,16 +36,18 @@ from unibot.mt_act_policy import MTACTPolicy, IFACE_CAM, OBS_STATE_KEYS
 p = MTACTPolicy()
 meta = p.metadata  # @property, no parens
 print("metadata keys:", list(meta.keys()))
-assert set(meta.keys()) == {"control_space","data_keys","obs_chunk_size","action_chunk_size","token"}, "metadata field mismatch"
+assert set(meta.keys()) == {"control_space","obs_delta_indices","image_resize","action_chunk_size","token"}, "metadata field mismatch"
 print("  control_space:", meta["control_space"])
-print("  data_keys count:", len(meta["data_keys"]))
-print("  obs_chunk_size:", meta["obs_chunk_size"])
+print("  obs_delta_indices count:", len(meta["obs_delta_indices"]))
+print("  image_resize count:", len(meta["image_resize"]))
 print("  action_chunk_size:", meta["action_chunk_size"])
 print("  token:", meta["token"])
 assert meta["token"] == "test-token-12345"
 
 # 构造真实观测(相机用IFACE_CAM键, state用OBS_STATE_KEYS, obs_chunk=2帧)
-oc = meta["obs_chunk_size"]
+# 新协议:从 obs_delta_indices 推断 obs_chunk(时间轴长度)
+sample_key = list(meta["obs_delta_indices"].keys())[1]  # 跳过 language
+oc = len(meta["obs_delta_indices"][sample_key])
 obs = {"observation.language": "test instruction"}
 for cam in IFACE_CAM:
     obs[cam] = np.zeros((oc, 480, 640, 3), dtype=np.uint8)
